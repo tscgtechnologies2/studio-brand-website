@@ -1,0 +1,14 @@
+High-resolution photographic sources
+
+The following source photographs are available for free use under the Unsplash License
+and have been downloaded, cropped, color-graded, and optimized locally for the project:
+
+https://unsplash.com/photos/oaJaBFVMUQ4
+https://unsplash.com/photos/2G2nlUR9VrU
+https://unsplash.com/photos/5Io0sH2XEdk
+https://unsplash.com/photos/U8S7N3zAU5U
+https://unsplash.com/photos/igFloOIkhjs
+https://unsplash.com/photos/A2gCxqX9bsI
+
+The four team portraits and the footer texture are original SVG artwork created for this project.
+No remote images are loaded by the website.

@@ -1,0 +1,7 @@
+Visual asset notes
+
+All website visuals are bundled locally in assets/images/.
+The photography-style visuals were created from AI-generated Studio Brand concept artwork and optimized into WebP images.
+The footer texture is an original SVG created for this project.
+
+No remote image links are required.
